@@ -1,0 +1,10 @@
+Senior Software Architect with 8 years of experience in system design and innovation.
+Led the strategic development of scalable microservices architecture serving millions of users.
+Designed and implemented cloud-native solutions that reduced infrastructure costs by 40%.
+Pioneered the adoption of containerization and DevOps practices across the organization.
+Created comprehensive technical roadmaps aligned with business objectives and long-term vision.
+Architected real-time data processing systems that enabled new product capabilities.
+Mentored engineering teams on best practices for system design and scalability.
+Transformed legacy monolithic applications into modern, distributed systems.
+Drove innovation through research and evaluation of emerging technologies.
+Built frameworks that accelerated development velocity and improved system reliability.

@@ -1,0 +1,18 @@
+# RoleColorAI Resume Analyzer - Requirements
+# This project uses only Python standard library modules
+# No external dependencies required
+
+# Python version requirement
+python>=3.7
+
+# Optional: For enhanced text processing (not required for basic functionality)
+# nltk>=3.6
+# spacy>=3.4.0
+
+# Optional: For advanced analysis (not required for basic functionality)  
+# pandas>=1.3.0
+# numpy>=1.21.0
+
+# Optional: For LLM-based summary generation (not required for basic functionality)
+# openai>=0.27.0
+# anthropic>=0.3.0
